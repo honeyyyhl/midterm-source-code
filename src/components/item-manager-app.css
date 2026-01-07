@@ -1,0 +1,76 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  padding-left: 20px; /* Header alignment */
+}
+
+/* Table basic style */
+.item-table {
+  border-collapse: collapse;
+  text-align: left;
+  width: 100%; /* Make table full width */
+}
+
+.item-table th,
+.item-table td {
+  border-bottom: 1px solid black;
+  padding: 10px 15px; /* Add padding to cells */
+}
+
+/* Header */
+#h1 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 20px; /* Add space below header */
+}
+
+/* Column widths */
+#col-item-id {
+  width: 8%;
+}
+
+#col-item-name {
+  width: 20%;
+}
+
+#col-item-category {
+  width: 20%;
+  text-align: center;
+}
+
+#col-item-price {
+  width: 15%;
+}
+
+#col-item-action {
+  width: 15%;
+  text-align: center; /* Center the Action header */
+}
+
+/* Center category cells */
+.item-table tbody td:nth-child(3) {
+  text-align: center;
+}
+
+/* Center action cells */
+.item-table tbody td:nth-child(5) {
+  text-align: center;
+}
+
+/* Input styling */
+.item-table input,
+.item-table select {
+  width: 90%;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+.item-table button {
+  padding: 5px 15px;
+  cursor: pointer;
+}
+
+/* Error message */
+#error-message {
+  margin-top: 10px;
+  color: red;
+}
